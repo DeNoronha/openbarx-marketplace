@@ -542,7 +542,7 @@
         "wifiAdb": true
       },
       "source": "https://github.com/DeNoronha/UltraWorkspaceMac/tree/main/UltraWorkspaceMac/android/DeckhandMonitor",
-      "homepage": "https://openbarx.com/bar-apps/"
+      "homepage": "https://openbarx.com/bar-apps/#kiosk"
     },
     {
       "id": "nl.denoronha.deckhand.walk",
