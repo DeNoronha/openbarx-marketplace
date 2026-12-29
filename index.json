@@ -679,7 +679,7 @@
       "kind": "cube-card",
       "name": "Home Assistant",
       "version": "1.0",
-      "summary": "Control a Home Assistant light or switch from the VivoCube. Choose a light, switch, or custom on/off icon in Deckhand.",
+      "summary": "Show a Home Assistant light or switch on the VivoCube. Choose built-in or custom on/off icons and install VivoCube Helper from Deckhand → Bar System.",
       "publisher": "De Noronha Consulting",
       "category": "VivoCube",
       "license": "MIT",
