@@ -23,6 +23,24 @@
       "homepage": "https://openbarx.com/bar-apps/"
     },
     {
+      "id": "nl.denoronha.deckhand.serverstats",
+      "kind": "bar-app",
+      "name": "Server Stats",
+      "version": "2.9",
+      "summary": "CPU, RAM, temperatures, disks and storage pools from Beszel, TrueNAS and Glances. Configure sources in Deckhand and view live readings directly on the CoreBar.",
+      "publisher": "Tony Ko",
+      "category": "Productivity",
+      "license": "MIT",
+      "icon": "https://openbarx.com/assets/img/icons/serverstats.png",
+      "banner": "https://openbarx.com/assets/img/screens/bar-serverstats.png",
+      "distribution": "bundled-with-deckhand",
+      "requires": {
+        "wifiAdb": true
+      },
+      "source": "https://github.com/tkodev/deckhand-app/tree/feat/server-stats",
+      "homepage": "https://github.com/tkodev"
+    },
+    {
       "id": "nl.denoronha.deckhand.claude",
       "kind": "bar-app",
       "name": "Claude",
