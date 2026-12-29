@@ -563,6 +563,24 @@
       "homepage": "https://openbarx.com/manual/"
     },
     {
+      "id": "nl.denoronha.deckhand.vivocube",
+      "kind": "bar-app",
+      "name": "Home Assistant",
+      "version": "1.5",
+      "summary": "Control your Home Assistant lights and switches on the CoreBar. Four tiles fit across the screen, with horizontal scrolling for more. Starts at boot and runs without Deckhand.",
+      "publisher": "Tony Ko",
+      "category": "Smart Home",
+      "license": "MIT",
+      "icon": "https://openbarx.com/assets/img/icons/home-assistant.png",
+      "banner": "https://openbarx.com/assets/img/screens/bar-home-assistant.png",
+      "distribution": "bundled-with-deckhand",
+      "requires": {
+        "wifiAdb": true
+      },
+      "source": "https://github.com/tkodev/deckhand-app/tree/feat/vivocube-home-assistant",
+      "homepage": "https://github.com/tkodev"
+    },
+    {
       "id": "nl.denoronha.deckhand.card.weather",
       "kind": "cube-card",
       "name": "Weather",
