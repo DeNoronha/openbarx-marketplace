@@ -675,6 +675,31 @@
       "homepage": "https://openbarx.com/manual/"
     },
     {
+      "id": "nl.denoronha.deckhand.card.home-assistant",
+      "kind": "cube-card",
+      "name": "Home Assistant",
+      "version": "1.0",
+      "summary": "Show and control a light or switch on the VivoCube. Install the Home Assistant CoreBar app, add entities in Apps, then choose an entity and icon in the card settings.",
+      "publisher": "Tony Ko",
+      "category": "VivoCube",
+      "license": "MIT",
+      "targets": [
+        "vivocube"
+      ],
+      "icon": "https://openbarx.com/assets/img/icons/home-assistant-vivocube.png",
+      "preview": [
+        "https://openbarx.com/assets/img/screens/cube-home-assistant.png",
+        "https://openbarx.com/assets/img/screens/cube-home-assistant-off.png"
+      ],
+      "distribution": "bundled-with-deckhand",
+      "requires": {
+        "barApp": "nl.denoronha.deckhand.vivocube",
+        "barAppVersion": "1.6"
+      },
+      "source": "https://github.com/tkodev/deckhand-app/tree/feat/home-assistant-vivocube-card",
+      "homepage": "https://github.com/tkodev"
+    },
+    {
       "id": "com.sanytron.plugin.zG0pN6aV1pF6yM5uX2qV0cH1cC0aK5gJ",
       "kind": "hotkey-pack",
       "name": "ZOOM Hotkey Plugin",
