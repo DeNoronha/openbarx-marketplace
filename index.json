@@ -694,9 +694,9 @@
       "distribution": "bundled-with-deckhand",
       "requires": {
         "barApp": "nl.denoronha.deckhand.vivocube",
-        "barAppVersion": "1.4"
+        "barAppVersion": "1.6"
       },
-      "source": "https://github.com/tkodev/deckhand-app/tree/feat/vivocube-home-assistant",
+      "source": "https://github.com/tkodev/deckhand-app/tree/feat/home-assistant-vivocube-card",
       "homepage": "https://github.com/tkodev"
     },
     {
