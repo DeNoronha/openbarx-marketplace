@@ -527,6 +527,24 @@
       "homepage": "https://openbarx.com/bar-apps/"
     },
     {
+      "id": "nl.denoronha.deckhand.kiosk",
+      "kind": "bar-app",
+      "name": "Kiosk Browser",
+      "version": "2.9",
+      "summary": "Open a dashboard or website full screen on the CoreBar. Set its URL, allowed pages, zoom, and custom CSS in Deckhand.",
+      "publisher": "Tony Ko",
+      "category": "Productivity",
+      "license": "MIT",
+      "icon": "https://openbarx.com/assets/img/icons/kiosk.png",
+      "banner": "https://openbarx.com/assets/img/screens/bar-kiosk.png",
+      "distribution": "bundled-with-deckhand",
+      "requires": {
+        "wifiAdb": true
+      },
+      "source": "https://github.com/tkodev/deckhand-app/tree/feat/kiosk-browser",
+      "homepage": "https://github.com/tkodev"
+    },
+    {
       "id": "nl.denoronha.deckhand.walk",
       "kind": "bar-app",
       "name": "Walk",
