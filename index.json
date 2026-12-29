@@ -679,8 +679,8 @@
       "kind": "cube-card",
       "name": "Home Assistant",
       "version": "1.0",
-      "summary": "Show a Home Assistant light or switch on the VivoCube. Choose built-in or custom on/off icons and install VivoCube Helper from Deckhand → Bar System.",
-      "publisher": "De Noronha Consulting",
+      "summary": "Show and control a light or switch on the VivoCube. Install the Home Assistant CoreBar app, add entities in Apps, then choose an entity and icon in the card settings.",
+      "publisher": "Tony Ko",
       "category": "VivoCube",
       "license": "MIT",
       "targets": [
@@ -692,8 +692,12 @@
         "https://openbarx.com/assets/img/screens/cube-home-assistant-off.png"
       ],
       "distribution": "bundled-with-deckhand",
-      "source": "https://github.com/DeNoronha/UltraWorkspaceMac/blob/main/UltraWorkspaceMac/Sources/UltraWorkspaceApp/HomeAssistantCardSettings.swift",
-      "homepage": "https://openbarx.com/bar-apps/#vivocube-home-assistant"
+      "requires": {
+        "barApp": "nl.denoronha.deckhand.vivocube",
+        "barAppVersion": "1.4"
+      },
+      "source": "https://github.com/tkodev/deckhand-app/tree/feat/vivocube-home-assistant",
+      "homepage": "https://github.com/tkodev"
     },
     {
       "id": "com.sanytron.plugin.zG0pN6aV1pF6yM5uX2qV0cH1cC0aK5gJ",
